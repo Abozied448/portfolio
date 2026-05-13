@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Nada Magdy — Medical graduate and graphic designer. Social media, branding, and illustrations."
+    />
+    <title>Nada Magdy | Graphic Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <header class="site-header" id="site-header">
+      <a class="logo" href="#top"><span class="logo-text">Nada Magdy</span></a>
+      <button class="nav-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-backdrop" aria-hidden="true"></div>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-inner">
+          <div class="hero-text">
+            <p class="eyebrow hero-entrance" data-entrance style="--e: 0">Hello, I’m</p>
+            <h1 class="hero-name hero-entrance" data-entrance style="--e: 1">
+              <span class="name-display">Nada Magdy</span>
+            </h1>
+            <p class="tagline hero-entrance" data-entrance style="--e: 2">Graphic design · Branding · Social media</p>
+            <p class="lead hero-entrance" data-entrance style="--e: 3">
+              Medical graduate and graphic designer — I combine clarity, craft, and strong visuals to turn complex ideas into memorable digital content.
+            </p>
+            <div class="hero-actions hero-entrance" data-entrance style="--e: 4">
+              <a class="btn primary" href="#work">View work</a>
+              <a class="btn ghost" href="#contact">Get in touch</a>
+            </div>
+          </div>
+          <div class="hero-photo hero-entrance" data-entrance style="--e: 2">
+            <div class="photo-blob" aria-hidden="true"></div>
+            <div class="photo-ring">
+              <img src="assets/profile.jpg" alt="Nada Magdy" width="400" height="400" loading="eager" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section reveal-on-scroll">
+        <header class="section-head section-head--en-primary">
+          <p class="section-kicker">About</p>
+          <h2 class="section-title-en">About</h2>
+        </header>
+        <div class="about-panel">
+          <p class="about-lead">
+            I'm <strong>Nada Magdy</strong> — a medical graduate turned visual storyteller. I bring research-based clarity, elegant typography, and strong brand systems to digital campaigns and social content.
+          </p>
+          <p>
+            My work sits at the intersection of health, education, and creative communication. I design visual experiences that simplify complex ideas, help brands stand out, and feel meaningful to their audience.
+          </p>
+          <p>
+            Whether I’m crafting a campaign identity, a social media series, or a digital poster, I focus on strategy, accessibility, and polished execution.
+          </p>
+          <ul class="about-focus" aria-label="Focus areas">
+            <li>Medical &amp; science communication</li>
+            <li>Brand identity &amp; campaign strategy</li>
+            <li>Social content, editorial, and motion-ready layouts</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="skills" class="section section-alt reveal-on-scroll">
+        <header class="section-head">
+          <h2>Skills</h2>
+          <p class="section-kicker">Skills & tools</p>
+        </header>
+        <ul class="skills">
+          <li>Social Media Graphic Design</li>
+          <li>Branding</li>
+          <li>Adobe InDesign</li>
+          <li>Adobe Illustrator</li>
+          <li>Adobe Photoshop</li>
+          <li>Graphic Design</li>
+          <li>Marketing</li>
+        </ul>
+      </section>
+
+      <section id="work" class="section reveal-on-scroll">
+        <header class="section-head section-head--en-primary">
+          <p class="section-kicker">Work</p>
+          <h2 class="section-title-en">Selected work</h2>
+        </header>
+        <p class="project-intro">
+          Each project uses an English <strong>title</strong> and optional <strong>caption</strong> in <code>projects.json</code>. Keep naming consistent for an international portfolio.
+        </p>
+        <details class="project-howto">
+          <summary>How do I add a project image?</summary>
+          <ol class="project-howto__steps">
+            <li>
+              Add your image file into <code>assets/projects/</code> locally, or upload it to GitHub under that folder.
+            </li>
+            <li>
+              Update <code>projects.json</code> by adding a new object for each project. Separate items with a comma when you have multiple entries.
+            </li>
+            <li>
+              Use English for <code>title</code> and <code>caption</code> and save your changes. GitHub Pages usually refreshes automatically within a minute.
+            </li>
+          </ol>
+          <pre class="project-howto__sample" dir="ltr">[
+  {
+    "image": "assets/projects/campaign-summer.jpg",
+    "title": "Summer awareness campaign",
+    "caption": "Social carousel + key visual"
+  }
+]</pre>
+        </details>
+        <div id="project-gallery" class="project-gallery" aria-live="polite"></div>
+      </section>
+
+      <section id="contact" class="section section-alt reveal-on-scroll">
+        <header class="section-head">
+          <h2>Contact</h2>
+          <p class="section-kicker">Let's talk</p>
+        </header>
+        <p class="prose contact-intro">Reach out by email, WhatsApp, or Instagram — links open the app or website.</p>
+        <ul class="contact-actions">
+          <li>
+            <a
+              class="contact-card contact-card--email"
+              href="mailto:yousef9786y@gmail.com?subject=Portfolio%20%E2%80%94%20Nada%20Magdy"
+            >
+              <span class="contact-card__label">Email</span>
+              <span class="contact-card__value">yousef9786y@gmail.com</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="contact-card contact-card--wa"
+              href="https://wa.me/201024916201?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%AA%D9%88%D8%A7%D8%B5%D9%84%D8%AA%20%D9%85%D9%86%20%D8%A8%D9%88%D8%B1%D8%AA%D9%81%D9%88%D9%84%D9%8A%D9%88%20Nada%20Magdy."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="contact-card__label">WhatsApp</span>
+              <span class="contact-card__value">+20 10 24916201</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="contact-card contact-card--ig"
+              href="https://www.instagram.com/nada__.magdi?igsh=MXY2d3ZtejNmcWowYg=="
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="contact-card__label">Instagram</span>
+              <span class="contact-card__value" dir="ltr">@nada__.magdi</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Project image"
+      hidden
+    >
+      <button type="button" class="lightbox__backdrop" data-lightbox-close aria-label="Close"></button>
+      <div class="lightbox__panel">
+        <button type="button" class="lightbox__close" data-lightbox-close aria-label="Close">×</button>
+        <img class="lightbox__img" src="" alt="" />
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <p><span lang="en">Nada Magdy</span> · © <span id="year"></span></p>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
